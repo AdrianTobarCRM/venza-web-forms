@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venza® — Contact VENZA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--midnight:#001738;--sky:#00A9E0;--horizon:#FDB71A;--cloud:#F5F5F5;--white:#FFFFFF;--ash:#5F6369;--radius:4px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;color:var(--midnight);background:var(--cloud);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.form-card{background:var(--white);border-radius:12px;box-shadow:0 4px 32px rgba(0,23,56,.10);max-width:860px;width:100%;overflow:hidden}
+.accent-line{height:4px;background:linear-gradient(90deg,#00A9E0 0%,#E8318A 40%,#FDB71A 100%)}
+.form-header{background:var(--midnight);padding:16px 32px;display:flex;align-items:center;gap:14px}
+.form-header .logo-mark{flex-shrink:0;height:38px}
+.form-header .header-sep{width:1px;height:28px;background:rgba(255,255,255,.3);margin:0 6px}
+.form-header .header-section{color:rgba(255,255,255,.75);font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
+.form-body{padding:32px 36px 36px}
+.form-body h2{font-size:28px;font-weight:800;color:var(--midnight);margin-bottom:4px}
+.form-body .subtitle{font-size:14px;color:var(--ash);margin-bottom:28px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.col-title{font-size:14px;font-weight:700;color:var(--midnight);margin-bottom:16px}
+.field{margin-bottom:16px}
+.field-label{display:block;font-size:13px;font-weight:700;color:var(--midnight);margin-bottom:5px}
+.field-label .req{color:#E74C3C;margin-left:2px}
+.field-label .opt{color:var(--ash);font-weight:400;margin-left:4px}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field select,.field textarea{width:100%;padding:9px 12px;border:1px solid #D0D5DD;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:14px;color:var(--midnight);background:var(--white);transition:border .2s,box-shadow .2s;outline:none}
+.field input[type=text]:focus,.field input[type=email]:focus,.field input[type=tel]:focus,.field select:focus,.field textarea:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(0,169,224,.12)}
+.field textarea{resize:vertical;min-height:72px}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235F6369' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px}
+/* Radio & Checkbox groups */
+.radio-group,.check-group{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:6px}
+.radio-group label,.check-group label{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:400;color:var(--midnight);cursor:pointer}
+.radio-group input[type=radio],.check-group input[type=checkbox]{width:16px;height:16px;accent-color:var(--midnight);margin:0;flex-shrink:0}
+/* Name row */
+.name-row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.name-row input{padding:9px 12px;border:1px solid #D0D5DD;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:14px;color:var(--midnight);outline:none;width:100%}
+.name-row input::placeholder{color:var(--ash)}
+.name-row input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(0,169,224,.12)}
+/* Footer row: GDPR + Submit inline */
+.footer-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;padding-top:8px}
+.footer-row .gdpr-check{display:flex;align-items:center;gap:8px}
+.footer-row .gdpr-check input[type=checkbox]{width:16px;height:16px;accent-color:var(--midnight);flex-shrink:0}
+.footer-row .gdpr-check label{font-size:13px;font-weight:400;color:var(--ash);cursor:pointer}
+.footer-row .gdpr-check label a{color:var(--midnight);text-decoration:underline}
+.btn-submit{padding:10px 32px;background:var(--midnight);color:var(--white);border:none;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:background .2s;flex-shrink:0}
+.btn-submit:hover{background:#002952}
+@media(max-width:680px){
+  .form-grid{grid-template-columns:1fr}
+  .name-row{grid-template-columns:1fr}
+  .form-body{padding:24px}
+  .form-header{padding:14px 24px}
+  .footer-row{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="form-card">
+  <div class="accent-line"></div>
+  <div class="form-header">
+    <img src="https://d80000000ljkleas.my.site.com/trm/resource/VenzaLogoReverse2026" alt="Venza®" height="38" class="logo-mark">
+    <div class="header-sep"></div>
+    <span class="header-section">Sales &amp; Marketing</span>
+  </div>
+
+  <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00D80000000LjkL" method="POST" id="leadForm">
+    <input type="hidden" name="oid" value="00D80000000LjkL">
+    <input type="hidden" name="retURL" value="https://d80000000ljkleas.my.site.com/trm/resource/venza_thank_you">
+    <input type="hidden" id="00NQg000008SHR8" name="00NQg000008SHR8" value="">
+
+    <div class="form-body">
+      <h2>Contact VENZA</h2>
+      <p class="subtitle">Fill out the form below and a member of our team will follow up.</p>
+
+      <div class="form-grid">
+        <!-- LEFT COLUMN: Organization Details -->
+        <div class="col-left">
+          <div class="col-title">Organization Details</div>
+
+          <div class="field">
+            <span class="field-label">Hotel / Organization Name</span>
+            <input type="text" id="company" name="company" maxlength="255" required>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Number of Properties</span>
+            <div class="radio-group">
+              <label><input type="radio" name="00NQg000008SHVx" value="1" required> 1</label>
+              <label><input type="radio" name="00NQg000008SHVx" value="2-5"> 2-5</label>
+              <label><input type="radio" name="00NQg000008SHVx" value="6-15"> 6-15</label>
+              <label><input type="radio" name="00NQg000008SHVx" value="16+"> 16+</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Exact number of properties<span class="opt">(optional)</span></span>
+            <input type="text" id="numPropsExact" name="00NQg000008SHfd" maxlength="10">
+          </div>
+
+          <div class="field">
+            <span class="field-label">Region<span class="req">*</span></span>
+            <select id="00NQg000002MgFZ" name="00NQg000002MgFZ" required>
+              <option value="">Select region</option>
+              <option>North America</option><option>Latin America &amp; Caribbean</option>
+              <option>Europe</option><option>Middle East &amp; Africa</option>
+              <option>Asia Pacific</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Intent &amp; Qualification</span>
+          </div>
+          <div class="field">
+            <span class="field-label" style="font-weight:600;font-size:12px">Job Role</span>
+            <div class="check-group" style="flex-direction:column">
+              <label><input type="checkbox" name="00NQg000008SHir" value="Security Awareness Training"> Security Awareness Training</label>
+              <label><input type="checkbox" name="00NQg000008SHir" value="PCI Compliance"> PCI Compliance</label>
+              <label><input type="checkbox" name="00NQg000008SHir" value="Cybersecurity & Threat Protection"> Cybersecurity &amp; Threat Protection</label>
+              <label><input type="checkbox" name="00NQg000008SHir" value="Incident Response & Breach Readiness"> Incident Response &amp; Breach Readiness</label>
+              <label><input type="checkbox" name="00NQg000008SHir" value="Other"> Other</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Contact Details -->
+        <div class="col-right">
+          <div class="col-title">Contact Details</div>
+
+          <div class="field">
+            <div class="name-row">
+              <input type="text" id="first_name" name="first_name" maxlength="40" placeholder="First Name" required>
+              <input type="text" id="last_name" name="last_name" maxlength="80" placeholder="Last Name" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Title<span class="req">*</span></span>
+            <input type="text" id="title" name="title" maxlength="128" required>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Email</span>
+            <input type="email" id="email" name="email" maxlength="80" required>
+          </div>
+
+          <div class="field">
+            <span class="field-label" style="margin-bottom:8px">How would you like us to follow up?<span class="req">*</span></span>
+            <div class="radio-group">
+              <label><input type="radio" name="00NQg000008SHkT" value="Email" required> Email</label>
+              <label><input type="radio" name="00NQg000008SHkT" value="Phone"> Phone</label>
+              <label><input type="radio" name="00NQg000008SHkT" value="Email and Phone"> Email and Phone</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Phone<span class="opt">(optional)</span></span>
+            <input type="tel" id="phone" name="phone" maxlength="40">
+          </div>
+
+          <div class="field">
+            <span class="field-label">Message<span class="opt">(optional)</span></span>
+            <textarea id="description" name="description" placeholder="How can we help?"></textarea>
+          </div>
+        </div>
+      </div><!-- /form-grid -->
+
+      <!-- GDPR + Submit inline -->
+      <div class="footer-row">
+        <div class="gdpr-check">
+          <input type="checkbox" id="00NQg000008SHqv" name="00NQg000008SHqv" value="1" required>
+          <label for="00NQg000008SHqv">I agree to the <a href="https://www.venza.io/privacy-policy/" target="_blank">Privacy Policy</a>.</label>
+        </div>
+        <button type="submit" class="btn-submit">Submit</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+<script>
+document.getElementById('leadForm').addEventListener('submit',function(){
+  var cb=document.getElementById('00NQg000008SHqv');
+  if(cb.checked){document.getElementById('00NQg000008SHR8').value=new Date().toISOString();}
+});
+</script>
+</body>
+</html>
+

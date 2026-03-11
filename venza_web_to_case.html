@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venza® — New Support Ticket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--midnight:#001738;--sky:#00A9E0;--horizon:#FDB71A;--cloud:#F5F5F5;--white:#FFFFFF;--ash:#5F6369;--radius:8px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;color:var(--midnight);background:var(--cloud);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.form-card{background:var(--white);border-radius:16px;box-shadow:0 4px 24px rgba(0,23,56,.08);max-width:560px;width:100%;overflow:hidden}
+.form-header{background:var(--midnight);padding:32px 40px;text-align:center}
+.form-header svg{height:36px;margin-bottom:8px}
+.form-header h1{color:var(--white);font-size:22px;font-weight:600;margin:0}
+.form-header p{color:rgba(255,255,255,.7);font-size:14px;font-weight:400;margin-top:4px}
+.form-body{padding:32px 40px 40px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:13px;font-weight:600;color:var(--midnight);margin-bottom:5px}
+.field label .req{color:#E74C3C;margin-left:2px}
+.field input,.field select,.field textarea{width:100%;padding:10px 14px;border:1px solid #DFE1DC;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:14px;color:var(--midnight);background:var(--cloud);transition:border .2s,box-shadow .2s;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(0,169,224,.15)}
+.field textarea{resize:vertical;min-height:100px}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235F6369' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.row-2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.btn-submit{display:block;width:100%;padding:14px;background:var(--sky);color:var(--white);border:none;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:background .2s;margin-top:8px}
+.btn-submit:hover{background:#008BBD}
+.form-footer{text-align:center;padding:0 40px 24px;font-size:12px;color:var(--ash)}
+@media(max-width:560px){
+  .row-2{grid-template-columns:1fr}
+  .form-header,.form-body{padding:24px}
+}
+</style>
+</head>
+<body>
+<div class="form-card">
+  <div class="form-header">
+    <img src="https://d80000000ljkleas.my.site.com/trm/resource/VenzaLogoReverse2026" alt="Venza®" height="44" style="margin-bottom:8px">
+    <h1>New Support Ticket</h1>
+    <p>Submit your issue and our team will respond promptly.</p>
+  </div>
+
+  <form action="https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8&orgId=00D80000000LjkL" method="POST">
+    <input type="hidden" name="orgid" value="00D80000000LjkL">
+    <input type="hidden" name="retURL" value="https://d80000000ljkleas.my.site.com/trm/resource/venza_thank_you">
+    <input type="hidden" id="external" name="external" value="1">
+
+    <div class="form-body">
+      <!-- Name row -->
+      <div class="row-2">
+        <div class="field">
+          <label for="00NQg000008SP0T">First Name<span class="req">*</span></label>
+          <input id="00NQg000008SP0T" name="00NQg000008SP0T" maxlength="80" required>
+        </div>
+        <div class="field">
+          <label for="00NQg000008SP25">Last Name<span class="req">*</span></label>
+          <input id="00NQg000008SP25" name="00NQg000008SP25" maxlength="80" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email<span class="req">*</span></label>
+        <input id="email" name="email" type="email" maxlength="80" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" maxlength="40">
+      </div>
+
+      <div class="field">
+        <label for="00NQg000008HkZi">Hotel Management Company (HMC)<span class="req">*</span></label>
+        <input id="00NQg000008HkZi" name="00NQg000008HkZi" maxlength="255" required>
+      </div>
+
+      <div class="field">
+        <label for="subject">Subject<span class="req">*</span></label>
+        <input id="subject" name="subject" maxlength="255" required>
+      </div>
+
+      <div class="field">
+        <label for="description">Description<span class="req">*</span></label>
+        <textarea id="description" name="description" placeholder="Please describe your issue in detail..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit Ticket</button>
+    </div>
+  </form>
+  <div class="form-footer">© 2026 Venza®, Inc. All rights reserved.</div>
+</div>
+</body>
+</html>
+
